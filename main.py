@@ -23,6 +23,8 @@ def guard(line):
         problems.append(f"{len(line)} characters exceeds {MAX_CHARS}")
     if line.count("\n"):
         problems.append("line contains a newline")
+    if "dots" not in line.lower():
+        problems.append("line never mentions the typing dots")
     if problems:
         raise SystemExit("invalid entry: " + "; ".join(problems))
     return line
