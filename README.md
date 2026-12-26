@@ -1,8 +1,8 @@
 # Typing Dots, Then Nothing: The One-Liner Contest
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3.svg)](https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
-[![rank](https://make.fun/badge/lixiong8703/typing-dots-dec26pm/rank.svg)](https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
-[![reward](https://make.fun/badge/lixiong8703/typing-dots-dec26pm/reward.svg)](https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
+[![rank](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/lixiong8703/typing-dots-dec26pm/rank.svg)](https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
+[![reward](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/lixiong8703/typing-dots-dec26pm/reward.svg)](https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
 
 Competition: https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3
 
